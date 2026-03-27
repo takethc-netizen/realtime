@@ -1,0 +1,700 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		39116F562EFEA219006C37B4 /* RealtimeMaskApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39116F552EFEA219006C37B4 /* RealtimeMaskApp.swift */; };
+		39116F5A2EFEA21C006C37B4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 39116F592EFEA21C006C37B4 /* Assets.xcassets */; };
+		39116F5D2EFEA21C006C37B4 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 39116F5C2EFEA21C006C37B4 /* Preview Assets.xcassets */; };
+		39116F672EFEA21C006C37B4 /* RealtimeMaskTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39116F662EFEA21C006C37B4 /* RealtimeMaskTests.swift */; };
+		39116F712EFEA21C006C37B4 /* RealtimeMaskUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39116F702EFEA21C006C37B4 /* RealtimeMaskUITests.swift */; };
+		39116F732EFEA21C006C37B4 /* RealtimeMaskUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39116F722EFEA21C006C37B4 /* RealtimeMaskUITestsLaunchTests.swift */; };
+		39116F822EFEA668006C37B4 /* face_landmarker.task in Resources */ = {isa = PBXBuildFile; fileRef = 39116F802EFEA668006C37B4 /* face_landmarker.task */; };
+		39116F832EFEA668006C37B4 /* edgeface_xs.onnx in Resources */ = {isa = PBXBuildFile; fileRef = 39116F812EFEA668006C37B4 /* edgeface_xs.onnx */; };
+		39116F852EFEA6CE006C37B4 /* FaceLandmarker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39116F842EFEA6CE006C37B4 /* FaceLandmarker.swift */; };
+		39116F872EFEA704006C37B4 /* FaceRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39116F862EFEA704006C37B4 /* FaceRecognizer.swift */; };
+		39116F892EFEA743006C37B4 /* CameraManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39116F882EFEA743006C37B4 /* CameraManager.swift */; };
+		39116F8B2EFEA85A006C37B4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39116F8A2EFEA85A006C37B4 /* ContentView.swift */; };
+		39116F8D2EFEB0B3006C37B4 /* PersonListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39116F8C2EFEB0B3006C37B4 /* PersonListView.swift */; };
+		39116F8F2EFEB251006C37B4 /* MaskRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39116F8E2EFEB251006C37B4 /* MaskRenderer.swift */; };
+		39116F912EFEB282006C37B4 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39116F902EFEB282006C37B4 /* SettingsView.swift */; };
+		39116F932EFEC9F0006C37B4 /* w600k_r50.onnx in Resources */ = {isa = PBXBuildFile; fileRef = 39116F922EFEC9F0006C37B4 /* w600k_r50.onnx */; };
+		39116F952F028000006C37B4 /* PersonDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39116F942F028000006C37B4 /* PersonDetailView.swift */; };
+		EBFCA08CA669B4C1BFACF9F9 /* Pods_RealtimeMask.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 11F5B95216253DC7CFD12DCB /* Pods_RealtimeMask.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		39116F632EFEA21C006C37B4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 39116F4A2EFEA219006C37B4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 39116F512EFEA219006C37B4;
+			remoteInfo = RealtimeMask;
+		};
+		39116F6D2EFEA21C006C37B4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 39116F4A2EFEA219006C37B4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 39116F512EFEA219006C37B4;
+			remoteInfo = RealtimeMask;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0AC783D507C6E45035BC0BED /* Pods-RealtimeMask.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RealtimeMask.debug.xcconfig"; path = "Target Support Files/Pods-RealtimeMask/Pods-RealtimeMask.debug.xcconfig"; sourceTree = "<group>"; };
+		11F5B95216253DC7CFD12DCB /* Pods_RealtimeMask.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RealtimeMask.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		39116F522EFEA219006C37B4 /* RealtimeMask.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RealtimeMask.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		39116F552EFEA219006C37B4 /* RealtimeMaskApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealtimeMaskApp.swift; sourceTree = "<group>"; };
+		39116F592EFEA21C006C37B4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		39116F5C2EFEA21C006C37B4 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		39116F622EFEA21C006C37B4 /* RealtimeMaskTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RealtimeMaskTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		39116F662EFEA21C006C37B4 /* RealtimeMaskTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealtimeMaskTests.swift; sourceTree = "<group>"; };
+		39116F6C2EFEA21C006C37B4 /* RealtimeMaskUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RealtimeMaskUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		39116F702EFEA21C006C37B4 /* RealtimeMaskUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealtimeMaskUITests.swift; sourceTree = "<group>"; };
+		39116F722EFEA21C006C37B4 /* RealtimeMaskUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealtimeMaskUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		39116F802EFEA668006C37B4 /* face_landmarker.task */ = {isa = PBXFileReference; lastKnownFileType = file; path = face_landmarker.task; sourceTree = "<group>"; };
+		39116F812EFEA668006C37B4 /* edgeface_xs.onnx */ = {isa = PBXFileReference; lastKnownFileType = file; path = edgeface_xs.onnx; sourceTree = "<group>"; };
+		39116F842EFEA6CE006C37B4 /* FaceLandmarker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceLandmarker.swift; sourceTree = "<group>"; };
+		39116F862EFEA704006C37B4 /* FaceRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceRecognizer.swift; sourceTree = "<group>"; };
+		39116F882EFEA743006C37B4 /* CameraManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraManager.swift; sourceTree = "<group>"; };
+		39116F8A2EFEA85A006C37B4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		39116F8C2EFEB0B3006C37B4 /* PersonListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonListView.swift; sourceTree = "<group>"; };
+		39116F8E2EFEB251006C37B4 /* MaskRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaskRenderer.swift; sourceTree = "<group>"; };
+		39116F902EFEB282006C37B4 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		39116F922EFEC9F0006C37B4 /* w600k_r50.onnx */ = {isa = PBXFileReference; lastKnownFileType = file; path = w600k_r50.onnx; sourceTree = "<group>"; };
+		39116F942F028000006C37B4 /* PersonDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonDetailView.swift; sourceTree = "<group>"; };
+		EAE47BDA94B68F223EFCA78E /* Pods-RealtimeMask.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RealtimeMask.release.xcconfig"; path = "Target Support Files/Pods-RealtimeMask/Pods-RealtimeMask.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		39116F4F2EFEA219006C37B4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EBFCA08CA669B4C1BFACF9F9 /* Pods_RealtimeMask.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		39116F5F2EFEA21C006C37B4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		39116F692EFEA21C006C37B4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		39116F492EFEA219006C37B4 = {
+			isa = PBXGroup;
+			children = (
+				39116F902EFEB282006C37B4 /* SettingsView.swift */,
+				39116F8E2EFEB251006C37B4 /* MaskRenderer.swift */,
+				39116F942F028000006C37B4 /* PersonDetailView.swift */,
+				39116F8C2EFEB0B3006C37B4 /* PersonListView.swift */,
+				39116F8A2EFEA85A006C37B4 /* ContentView.swift */,
+				39116F882EFEA743006C37B4 /* CameraManager.swift */,
+				39116F862EFEA704006C37B4 /* FaceRecognizer.swift */,
+				39116F842EFEA6CE006C37B4 /* FaceLandmarker.swift */,
+				39116F7F2EFEA5D1006C37B4 /* Models */,
+				39116F542EFEA219006C37B4 /* RealtimeMask */,
+				39116F652EFEA21C006C37B4 /* RealtimeMaskTests */,
+				39116F6F2EFEA21C006C37B4 /* RealtimeMaskUITests */,
+				39116F532EFEA219006C37B4 /* Products */,
+				48CE39C0C068E0D6451E11DD /* Pods */,
+				D525347357FA6C4608AC9E00 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		39116F532EFEA219006C37B4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				39116F522EFEA219006C37B4 /* RealtimeMask.app */,
+				39116F622EFEA21C006C37B4 /* RealtimeMaskTests.xctest */,
+				39116F6C2EFEA21C006C37B4 /* RealtimeMaskUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		39116F542EFEA219006C37B4 /* RealtimeMask */ = {
+			isa = PBXGroup;
+			children = (
+				39116F552EFEA219006C37B4 /* RealtimeMaskApp.swift */,
+				39116F592EFEA21C006C37B4 /* Assets.xcassets */,
+				39116F5B2EFEA21C006C37B4 /* Preview Content */,
+			);
+			path = RealtimeMask;
+			sourceTree = "<group>";
+		};
+		39116F5B2EFEA21C006C37B4 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				39116F5C2EFEA21C006C37B4 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		39116F652EFEA21C006C37B4 /* RealtimeMaskTests */ = {
+			isa = PBXGroup;
+			children = (
+				39116F662EFEA21C006C37B4 /* RealtimeMaskTests.swift */,
+			);
+			path = RealtimeMaskTests;
+			sourceTree = "<group>";
+		};
+		39116F6F2EFEA21C006C37B4 /* RealtimeMaskUITests */ = {
+			isa = PBXGroup;
+			children = (
+				39116F702EFEA21C006C37B4 /* RealtimeMaskUITests.swift */,
+				39116F722EFEA21C006C37B4 /* RealtimeMaskUITestsLaunchTests.swift */,
+			);
+			path = RealtimeMaskUITests;
+			sourceTree = "<group>";
+		};
+		39116F7F2EFEA5D1006C37B4 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				39116F922EFEC9F0006C37B4 /* w600k_r50.onnx */,
+				39116F812EFEA668006C37B4 /* edgeface_xs.onnx */,
+				39116F802EFEA668006C37B4 /* face_landmarker.task */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		48CE39C0C068E0D6451E11DD /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				0AC783D507C6E45035BC0BED /* Pods-RealtimeMask.debug.xcconfig */,
+				EAE47BDA94B68F223EFCA78E /* Pods-RealtimeMask.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		D525347357FA6C4608AC9E00 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				11F5B95216253DC7CFD12DCB /* Pods_RealtimeMask.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		39116F512EFEA219006C37B4 /* RealtimeMask */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 39116F762EFEA21C006C37B4 /* Build configuration list for PBXNativeTarget "RealtimeMask" */;
+			buildPhases = (
+				F2A4C76F0E9088776FF6DA12 /* [CP] Check Pods Manifest.lock */,
+				39116F4E2EFEA219006C37B4 /* Sources */,
+				39116F4F2EFEA219006C37B4 /* Frameworks */,
+				39116F502EFEA219006C37B4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RealtimeMask;
+			productName = RealtimeMask;
+			productReference = 39116F522EFEA219006C37B4 /* RealtimeMask.app */;
+			productType = "com.apple.product-type.application";
+		};
+		39116F612EFEA21C006C37B4 /* RealtimeMaskTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 39116F792EFEA21C006C37B4 /* Build configuration list for PBXNativeTarget "RealtimeMaskTests" */;
+			buildPhases = (
+				39116F5E2EFEA21C006C37B4 /* Sources */,
+				39116F5F2EFEA21C006C37B4 /* Frameworks */,
+				39116F602EFEA21C006C37B4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				39116F642EFEA21C006C37B4 /* PBXTargetDependency */,
+			);
+			name = RealtimeMaskTests;
+			productName = RealtimeMaskTests;
+			productReference = 39116F622EFEA21C006C37B4 /* RealtimeMaskTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		39116F6B2EFEA21C006C37B4 /* RealtimeMaskUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 39116F7C2EFEA21C006C37B4 /* Build configuration list for PBXNativeTarget "RealtimeMaskUITests" */;
+			buildPhases = (
+				39116F682EFEA21C006C37B4 /* Sources */,
+				39116F692EFEA21C006C37B4 /* Frameworks */,
+				39116F6A2EFEA21C006C37B4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				39116F6E2EFEA21C006C37B4 /* PBXTargetDependency */,
+			);
+			name = RealtimeMaskUITests;
+			productName = RealtimeMaskUITests;
+			productReference = 39116F6C2EFEA21C006C37B4 /* RealtimeMaskUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		39116F4A2EFEA219006C37B4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				KnownAssetTags = (
+					New,
+				);
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					39116F512EFEA219006C37B4 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					39116F612EFEA21C006C37B4 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 39116F512EFEA219006C37B4;
+					};
+					39116F6B2EFEA21C006C37B4 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 39116F512EFEA219006C37B4;
+					};
+				};
+			};
+			buildConfigurationList = 39116F4D2EFEA219006C37B4 /* Build configuration list for PBXProject "RealtimeMask" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 39116F492EFEA219006C37B4;
+			productRefGroup = 39116F532EFEA219006C37B4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				39116F512EFEA219006C37B4 /* RealtimeMask */,
+				39116F612EFEA21C006C37B4 /* RealtimeMaskTests */,
+				39116F6B2EFEA21C006C37B4 /* RealtimeMaskUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		39116F502EFEA219006C37B4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39116F5D2EFEA21C006C37B4 /* Preview Assets.xcassets in Resources */,
+				39116F932EFEC9F0006C37B4 /* w600k_r50.onnx in Resources */,
+				39116F5A2EFEA21C006C37B4 /* Assets.xcassets in Resources */,
+				39116F822EFEA668006C37B4 /* face_landmarker.task in Resources */,
+				39116F832EFEA668006C37B4 /* edgeface_xs.onnx in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		39116F602EFEA21C006C37B4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		39116F6A2EFEA21C006C37B4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		F2A4C76F0E9088776FF6DA12 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-RealtimeMask-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		39116F4E2EFEA219006C37B4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39116F562EFEA219006C37B4 /* RealtimeMaskApp.swift in Sources */,
+				39116F912EFEB282006C37B4 /* SettingsView.swift in Sources */,
+				39116F8B2EFEA85A006C37B4 /* ContentView.swift in Sources */,
+				39116F872EFEA704006C37B4 /* FaceRecognizer.swift in Sources */,
+				39116F852EFEA6CE006C37B4 /* FaceLandmarker.swift in Sources */,
+				39116F892EFEA743006C37B4 /* CameraManager.swift in Sources */,
+				39116F8F2EFEB251006C37B4 /* MaskRenderer.swift in Sources */,
+				39116F952F028000006C37B4 /* PersonDetailView.swift in Sources */,
+				39116F8D2EFEB0B3006C37B4 /* PersonListView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		39116F5E2EFEA21C006C37B4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39116F672EFEA21C006C37B4 /* RealtimeMaskTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		39116F682EFEA21C006C37B4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39116F712EFEA21C006C37B4 /* RealtimeMaskUITests.swift in Sources */,
+				39116F732EFEA21C006C37B4 /* RealtimeMaskUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		39116F642EFEA21C006C37B4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 39116F512EFEA219006C37B4 /* RealtimeMask */;
+			targetProxy = 39116F632EFEA21C006C37B4 /* PBXContainerItemProxy */;
+		};
+		39116F6E2EFEA21C006C37B4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 39116F512EFEA219006C37B4 /* RealtimeMask */;
+			targetProxy = 39116F6D2EFEA21C006C37B4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		39116F742EFEA21C006C37B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		39116F752EFEA21C006C37B4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		39116F772EFEA21C006C37B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0AC783D507C6E45035BC0BED /* Pods-RealtimeMask.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"RealtimeMask/Preview Content\"";
+				DEVELOPMENT_TEAM = D5VVFM9XN5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = for_face_detection;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				NEW_SETTING = "";
+				PRODUCT_BUNDLE_IDENTIFIER = take.RealtimeMask;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		39116F782EFEA21C006C37B4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EAE47BDA94B68F223EFCA78E /* Pods-RealtimeMask.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"RealtimeMask/Preview Content\"";
+				DEVELOPMENT_TEAM = D5VVFM9XN5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = for_face_detection;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				NEW_SETTING = "";
+				PRODUCT_BUNDLE_IDENTIFIER = take.RealtimeMask;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		39116F7A2EFEA21C006C37B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D5VVFM9XN5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = take.RealtimeMaskTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RealtimeMask.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RealtimeMask";
+			};
+			name = Debug;
+		};
+		39116F7B2EFEA21C006C37B4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D5VVFM9XN5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = take.RealtimeMaskTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RealtimeMask.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RealtimeMask";
+			};
+			name = Release;
+		};
+		39116F7D2EFEA21C006C37B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D5VVFM9XN5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = take.RealtimeMaskUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RealtimeMask;
+			};
+			name = Debug;
+		};
+		39116F7E2EFEA21C006C37B4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = D5VVFM9XN5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = take.RealtimeMaskUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RealtimeMask;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		39116F4D2EFEA219006C37B4 /* Build configuration list for PBXProject "RealtimeMask" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				39116F742EFEA21C006C37B4 /* Debug */,
+				39116F752EFEA21C006C37B4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		39116F762EFEA21C006C37B4 /* Build configuration list for PBXNativeTarget "RealtimeMask" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				39116F772EFEA21C006C37B4 /* Debug */,
+				39116F782EFEA21C006C37B4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		39116F792EFEA21C006C37B4 /* Build configuration list for PBXNativeTarget "RealtimeMaskTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				39116F7A2EFEA21C006C37B4 /* Debug */,
+				39116F7B2EFEA21C006C37B4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		39116F7C2EFEA21C006C37B4 /* Build configuration list for PBXNativeTarget "RealtimeMaskUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				39116F7D2EFEA21C006C37B4 /* Debug */,
+				39116F7E2EFEA21C006C37B4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 39116F4A2EFEA219006C37B4 /* Project object */;
+}

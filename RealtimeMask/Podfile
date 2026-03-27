@@ -1,0 +1,11 @@
+platform :ios, '15.0'
+
+target 'RealtimeMask' do
+  use_frameworks!
+
+  # MediaPipe Face Landmarker
+  pod 'MediaPipeTasksVision', '~> 0.10.0'
+  
+  # ONNX Runtime (EdgeFace 用)
+  pod 'onnxruntime-objc', '~> 1.16.0'
+end
